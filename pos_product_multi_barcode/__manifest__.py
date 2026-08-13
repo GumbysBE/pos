@@ -16,6 +16,9 @@
     "assets": {
         "point_of_sale._assets_pos": [
             "pos_product_multi_barcode/static/src/app/store/product_product.esm.js",
-        ]
+        ],
+        "web.assets_tests": [
+            "pos_product_multi_barcode/static/tests/tours/pos_product_multi_barcode_tour.esm.js",
+        ],
     },
 }

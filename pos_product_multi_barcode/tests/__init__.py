@@ -1,2 +1,3 @@
 # License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl).
 from . import test_pos_product_multi_barcode
+from . import test_pos_product_multi_barcode_tour
